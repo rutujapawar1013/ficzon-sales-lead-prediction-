@@ -1,0 +1,10 @@
+pymysql
+cryptography
+pandas
+sentry-sdk
+sqlalchemy
+scikit-learn
+joblib
+matplotlib
+seaborn
+numpy
